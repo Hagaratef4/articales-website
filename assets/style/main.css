@@ -1,0 +1,108 @@
+body {
+    background-color: #FFF9ED;
+    transition: all 0.3 ease;
+}
+
+
+.navbar-nav .nav-link.active{
+    font-weight: 700;
+}
+
+.navbar-nav .nav-link.active:hover{
+    color: white;
+    font-weight: 700;
+}
+
+.navbar ul li a:hover{
+    background-color: #748566;
+    color: #fff;
+}
+
+.btn {
+    background-color: #E6FDD1 ;
+}
+.btn:hover {
+    background-color: #c3e0b0 ;
+}
+
+.card_cols {
+    background-color: #5A6A4F;
+}
+.card_col {
+    background-color: #BCAC93;
+}
+
+nav{
+    background-color: #efe8db ;
+}
+footer{
+    background-color: #efe8db ;
+}
+
+.text-justify{
+    text-align: justify;
+}
+
+input{
+    border: none;
+}
+textarea{
+    height: 300px;
+    border: none;
+}
+textarea:focus{
+    outline: none;
+    border: #748566 solid 2px;
+}
+input:focus{
+    outline: none;
+    border: #748566 solid 2px;
+}
+
+.create{
+    background-color: #5A6A4F;
+    color: white;
+}
+
+.header{
+    background-color: #BCAC93;
+    color: white;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.profilePic {
+    height: 200px;
+}
+
+input{
+    border-bottom: solid 1px gray;
+    background-color: transparent;
+}
+input:focus{
+    outline: none;
+    border-bottom: solid 2px gray;
+}
+
+label{
+    font-size: 13px;
+}
+
+.prof{
+    border-bottom: dashed rgb(200, 187, 187);
+}
+.prof h3{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.prof p{
+    color: rgb(200, 187, 187);
+}
+
+.profile{
+    background-color: #E6FDD1;
+}
+
+.show-more{
+    background-color: #857964;
+}
+
+
